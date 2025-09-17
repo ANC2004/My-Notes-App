@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Notes App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📝 My Notes</h1>
+
+    <form id="noteForm">
+      <input type="hidden" id="noteId">
+
+      <input type="text" id="title" placeholder="Enter note title" required>
+      <textarea id="content" placeholder="Enter note content" required></textarea>
+
+      <div class="form-buttons">
+        <button type="submit" class="save-btn">Save Note</button>
+        <button type="button" id="cancelEdit" class="cancel-btn">Cancel</button>
+      </div>
+    </form>
+
+    <div id="notesContainer"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
